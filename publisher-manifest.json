@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "58283d1f899b139bcf89e810",
+  "owner": "ghc336199",
+  "repo": "page-b731f0b7b99443a17528f49d",
+  "title": "青松",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b731f0b7b99443a17528f49d",
+      "a": "青松",
+      "b": "2027官方最新地址导航",
+      "entity": "青松",
+      "brand": "青松",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5cb50dd45891d7543aead43e92bd3818fcec8c516fa250bc82eec1ec441b1590",
+      "content": {
+        "primary_entity": "青松",
+        "keyword1": "青松",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，青松提供多档位海外网络加速服务，覆盖基础版、旗舰版与团队版，满足个人娱乐、流媒体解锁、办公协作及团队多设备并发需求。月付灵活，年付更划算，按设备数量与流量需求挑选合适套餐即可。",
+          "AI_HERO_SUBTITLE": "青松加速，畅连全球网络",
+          "AI_HERO_INTRO": "青松是面向跨境场景的海外加速器品牌，提供基础、旗舰与团队三档订阅。用户可根据设备数量、月流量和节点偏好选择套餐，并按客户端文档配置订阅，获得更稳定的网络访问体验。",
+          "AI_VISUAL_TITLE": "青松加速·连接全球",
+          "AI_HIGHLIGHT_1": "三档套餐·按需选择",
+          "AI_HIGHLIGHT_2": "多设备在线·灵活订阅",
+          "AI_HIGHLIGHT_3": "IPLC专线·游戏优化",
+          "AI_FEATURES_TITLE": "青松服务特点",
+          "AI_FEATURES_INTRO": "青松在套餐配置、设备适配与订阅周期上为不同用户做了细分，方便按实际场景快速定位。",
+          "AI_FEATURE_TITLE_1": "套餐梯度清晰",
+          "AI_FEATURE_TEXT_1": "基础版100GB/3设备，旗舰版300GB/5设备，团队版1000GB/20设备，按用量选档。",
+          "AI_FEATURE_TITLE_2": "订阅周期灵活",
+          "AI_FEATURE_TEXT_2": "月付低至¥15起，年付享更低日均成本，三种套餐均支持按月或按年订阅。",
+          "AI_FEATURE_TITLE_3": "设备适配广泛",
+          "AI_FEATURE_TEXT_3": "按手机、电脑或路由器选择对应客户端，依文档导入订阅即可开始使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "青松支持在常见操作系统上配置订阅，建议先确认设备平台，再下载对应客户端并导入订阅信息。",
+          "AI_PLANS_TITLE": "青松套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版覆盖主流流媒体与游戏加速，团队版提供高带宽与定制路由，按设备数和流量需求对比选择。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从确认需求到完成订阅配置，按设备与使用场景选择合适套餐后依客户端文档操作即可。",
+          "AI_STEP_TITLE_1": "选服务",
+          "AI_STEP_TEXT_1": "根据设备数量、月流量与流媒体或游戏需求，在基础版、旗舰版与团队版中选定适合的套餐。",
+          "AI_STEP_TITLE_2": "看适配",
+          "AI_STEP_TEXT_2": "确认所用设备的操作系统与客户端支持情况，查看当前套餐允许的在线设备数量是否满足需求。",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_STEP_TEXT_3": "下载对应客户端后按照文档导入订阅信息，完成后即可在所选设备上使用青松加速服务。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "青松加速·选对套餐",
+          "AI_CLOSING_TEXT": "根据设备与流量需求对比三档套餐，按客户端文档配置订阅，即刻连接青松加速。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。超出数量时可先断开不用的设备，或升级到更高版本。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览与视频建议 300GB 以上，多人共用可选团队版。",
+          "AI_FAQ_ANSWER_3": "基础版为普通线路节点池，旗舰版含 IPLC 专线并对游戏加速优化，团队版提供 VIP 专属高带宽节点。按延迟和带宽需求选择。",
+          "AI_FAQ_ANSWER_4": "可以。基础版按年付 ¥150，旗舰版按年付 ¥350，团队版按年付 ¥850，比月付更划算，订阅周期内套餐权益保持不变。",
+          "AI_FAQ_ANSWER_5": "在客户端中导入订阅链接即可，支持 Clash、Shadowrocket、Surge、v2rayN 等常见客户端。各客户端的具体操作可参考青松配置文档。",
+          "AI_FAQ_QUESTION_1": "青松套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "每月流量用完了怎么办？",
+          "AI_FAQ_QUESTION_3": "普通线路和 IPLC 专线有什么区别？",
+          "AI_FAQ_QUESTION_4": "可以按年付吗？年付有什么优惠？",
+          "AI_FAQ_QUESTION_5": "如何把青松订阅导入客户端？",
+          "AI_FAQ_TITLE": "青松常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xinkeguanzx.com",
+    "host": "xinkeguanzx.com"
+  },
+  "file_hashes": {
+    "index.html": "06b8df74bc0e97a32c669bf56347700c9d188158cceccf4a091983658b155830",
+    "sitemap.xml": "7fb5a5c39e37f783399a0844dedaa0d9c7a828869b9a3c3f1a7bd3677f8a475d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1720c6afb69513e856bec8cea1981fe8f4823af077e7c08ce1fca1ef8869ba00",
+    "robots.txt": "6c55b713c633f9212dc8b677664d406ca7f43da0aa9812ac811cbda985be5e05",
+    "2a07d0c7db3ef08c05b730d435d4559c.txt": "5089b0229dfe8ed791873fdf2714f35aea8f169f916820f189416d6afea2f2c0"
+  },
+  "revision": "3f6e67a9f865fcb73cb92ade8a7f17b0e44d2191508a407fe20541555a21a44f"
+}
